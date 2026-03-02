@@ -1,0 +1,107 @@
+* {
+    font-family: 'Times New Roman', Times, serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f0f0f0;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    padding: 40px 20px;
+}
+
+form {
+    background-color: purple;
+    padding: 40px;
+    border-radius: 20px;
+    width: 100%;
+    max-width: 600px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+h1 {
+    text-align: center;
+    color: black;
+    margin-bottom: 30px;
+    background-color: transparent;
+}
+
+label {
+    font-size: 15px;
+    display: block;
+    width: 100%;
+    margin-top: 15px;
+    margin-bottom: 8px;
+    text-align: left;  /* Labels on the LEFT */
+    color: black;
+    font-weight: bold;
+    background-color: transparent;
+}
+
+input {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+    background-color: white;
+    color: black;  /* Text is BLACK */
+}
+
+input[type="radio"] {
+    display: inline-block;
+    width: auto;
+    margin-right: 10px;
+}
+
+textarea {
+    display: block;
+    resize: vertical;  /* Allow vertical resizing */
+    width: 100%;
+    min-height: 150px;  /* LARGE textarea */
+    max-height: 300px;
+    padding: 12px;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+    font-family: 'Times New Roman', Times, serif;
+    background-color: white;
+    color: black;  /* Text is BLACK */
+}
+
+.btn {
+    display: flex;
+    gap: 20px;  /* Space BETWEEN buttons */
+    margin-top: 30px;
+    justify-content: center;
+    background-color: transparent;
+}
+
+.btn button {
+    padding: 12px 30px;
+    font-size: 16px;
+    font-weight: bold;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    background-color: white;
+    color: purple;
+}
+
+.btn button:hover {
+    background-color: black;
+    color: white;
+    transform: scale(1.05);
+}
